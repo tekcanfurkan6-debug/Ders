@@ -1512,7 +1512,7 @@ class _FileManagerScreenState extends State<FileManagerScreen> {
 
   Future<void> _pickFiles() async {
     try {
-      final res = await FilePicker.pickFiles(allowMultiple: true);
+      final res = await FilePicker.pickFiles();
       if (res == null) return;
       final blobDir = await FileNodeStorage.storagePath();
       int count = 0;
